@@ -4,6 +4,7 @@ This is my read.me
 
 Hi! I’m a 9th grade student, and this is my project for programming class.  
 The goal of this project is to create a website using **Python** that helps people understand the problem of **electronic waste (e-waste)** and how we can deal with it in better ways.
+📍Escola Castanheiras
 
 ---
 
